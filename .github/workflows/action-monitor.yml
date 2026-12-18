@@ -8,4 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: pip install psutil
-      - run: python3 system.monitor.py
+      - run: python3 system_monitor.py
